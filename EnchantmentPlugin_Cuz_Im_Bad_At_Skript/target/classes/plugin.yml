@@ -1,0 +1,4 @@
+name: EnchantmentPlugin_Cuz_Im_Bad_At_Skript
+version: '1.4-SNAPSHOT'
+main: me.Penguin17.enchantmentPlugin_Cuz_Im_Bad_At_Skript.EnchantmentPlugin_Cuz_Im_Bad_At_Skript
+api-version: '1.21'
